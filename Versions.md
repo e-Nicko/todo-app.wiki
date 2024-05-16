@@ -1,0 +1,1 @@
+Each version represents a certain stage of improvement: from simple to advanced.
